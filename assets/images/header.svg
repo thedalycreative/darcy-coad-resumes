@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="D'Arcy Coad — Retail Management · Fashion &amp; Textiles">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="D'Arcy Coad — Fashion &amp; Textiles">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1630"/><stop offset="1" stop-color="#33224d"/></linearGradient>
     <radialGradient id="glow1" cx="0.88" cy="0" r="0.55"><stop offset="0" stop-color="#ec4899" stop-opacity=".45"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
@@ -13,5 +13,5 @@
   <circle cx="140" cy="118" r="62" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4"/>
   <text x="140" y="138" text-anchor="middle" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="54" font-weight="800" fill="#fff">DC</text>
   <text x="240" y="118" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="64" font-weight="800" fill="#fff">D'Arcy Coad</text>
-  <text x="242" y="160" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="26" font-weight="600" fill="#f9a8d4">Retail Management · Fashion &amp; Textiles · Visual Merchandising</text>
+  <text x="242" y="160" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="26" font-weight="600" fill="#f9a8d4">Fashion &amp; Textiles · Alterations &amp; Tailoring · Design</text>
 </svg>

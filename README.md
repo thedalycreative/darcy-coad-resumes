@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/header.svg" alt="D'Arcy Coad — Retail Management · Fashion & Textiles · Visual Merchandising" width="100%">
+<img src="assets/images/header.svg" alt="D'Arcy Coad — Fashion & Textiles · Alterations & Tailoring · Studio Technician · Design" width="100%">
 
 <br>
 
@@ -10,7 +10,7 @@
 
 ![BA Hons](https://img.shields.io/badge/BA%20(Hons)-First%20Class-9d174d?style=flat-square)
 ![Perth WA](https://img.shields.io/badge/based%20in-Perth%2C%20WA-fbbf24?style=flat-square)
-![Retail and textiles](https://img.shields.io/badge/roles-retail%20%7C%20fashion%20%26%20textiles-8b5cf6?style=flat-square)
+![Founder](https://img.shields.io/badge/founder-RE%3AFORM%20Alterations-8b5cf6?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![A4 PDF](https://img.shields.io/badge/PDF-A4%20print--ready-dc2626?style=flat-square&logo=adobeacrobatreader&logoColor=white)
@@ -22,33 +22,28 @@
 
 ## 👋 What's this?
 
-The online home of D'Arcy Coad's resumes. D'Arcy is a fashion and textiles graduate with First Class Honours whose career bridges the studio and the shop floor, from ECU's fashion studios to managing stores for Bailey Nelson. Two resumes, one for each side of that.
+The online home of D'Arcy Coad's fashion & textiles resume. D'Arcy is a First Class Honours fashion and textiles graduate, founder of [RE:FORM Alterations & Tailoring](https://reform-alterations.vercel.app/) (a community-focused alterations business in Belmont, WA), former Senior Technical Assistant in ECU's fashion studios, and an exhibiting designer.
 
-| Resume | Best for | View online | Download |
-|---|---|---|---|
-| 🛍️ **Retail Management** | Assistant store manager, retail leadership and visual merchandising roles | [retail-resume.html](https://thedalycreative.github.io/darcy-coad-resumes/retail-resume.html) | [PDF](assets/pdf/Darcy-Coad-Resume-Retail-Management.pdf) · [Word](assets/docx/Darcy-Coad-Resume-Retail-Management.docx) |
-| ✂️ **Fashion & Textiles Technician** | Technician, studio support and education support roles | [textiles-resume.html](https://thedalycreative.github.io/darcy-coad-resumes/textiles-resume.html) | [PDF](assets/pdf/Darcy-Coad-Resume-Fashion-Textiles-Technician.pdf) · [Word](assets/docx/Darcy-Coad-Resume-Fashion-Textiles-Technician.docx) |
-
-Or start at the landing page: **[thedalycreative.github.io/darcy-coad-resumes](https://thedalycreative.github.io/darcy-coad-resumes/)**
+| View online | Download |
+|---|---|
+| **[thedalycreative.github.io/darcy-coad-resumes](https://thedalycreative.github.io/darcy-coad-resumes/)** | [PDF · 2 pages](assets/pdf/Darcy-Coad-Resume-Fashion-Textiles.pdf) · [Word](assets/docx/Darcy-Coad-Resume-Fashion-Textiles.docx) |
 
 ---
 
 ## 📸 Screenshots
 
-| Landing page | Retail resume |
+| On a desktop | On a phone |
 |---|---|
-| <img src="assets/images/screenshots/landing.png" alt="Landing page with both resumes" width="420"> | <img src="assets/images/screenshots/retail-resume.png" alt="Retail management resume" width="420"> |
-| **Fashion & textiles resume** | **On a phone** |
-| <img src="assets/images/screenshots/textiles-resume.png" alt="Fashion and textiles technician resume" width="420"> | <img src="assets/images/screenshots/mobile.png" alt="Retail resume on a phone" width="200"> |
+| <img src="assets/images/screenshots/resume.png" alt="D'Arcy Coad's fashion and textiles resume on a desktop" width="520"> | <img src="assets/images/screenshots/mobile.png" alt="The resume on a phone" width="200"> |
 
 ---
 
 ## ✨ Features
 
-- **Two resumes, one look.** A retail management version and a fashion & textiles technician version, each two A4 pages.
+- **One focused resume** for fashion and textiles roles: technician, tailoring, studio, design and visual merchandising.
 - **Australian format.** No photo or date of birth, reverse-chronological history, referees included.
-- **PDF and Word.** Download a print-ready PDF, or the Word file to tweak for a specific job.
-- **Print-ready.** *Download PDF* and *Print* buttons on every resume, with A4 print styles that keep sections together.
+- **PDF and Word.** Download a print-ready PDF, or the Word file to tailor for a specific job.
+- **Print-ready.** *Download PDF* and *Print* buttons, with A4 print styles that keep sections together.
 - **Light and accessible.** Plain HTML, CSS and a little JavaScript. Semantic headings, good contrast, keyboard-friendly buttons.
 
 ---
@@ -57,15 +52,15 @@ Or start at the landing page: **[thedalycreative.github.io/darcy-coad-resumes](h
 
 ```
 darcy-coad-resumes/
-├── index.html                 Landing page linking both resumes
-├── retail-resume.html         Retail Management resume
-├── textiles-resume.html       Fashion & Textiles Technician resume
+├── index.html                 The resume
+├── textiles-resume.html       Redirects to index.html (old link)
+├── retail-resume.html         Redirects to index.html (old link)
 ├── assets/
 │   ├── css/styles.css         Shared styles, including A4 print rules
-│   ├── js/scripts.js          Print buttons; external links open in a new tab
-│   ├── images/                Monogram, README banner and screenshots
-│   ├── pdf/                   Downloadable PDF versions
-│   └── docx/                  Editable Word versions
+│   ├── js/scripts.js          Print button; external links open in a new tab
+│   ├── images/                Monogram, employer logos, README banner and screenshots
+│   ├── pdf/                   Downloadable PDF
+│   └── docx/                  Editable Word version
 └── README.md
 ```
 
@@ -76,8 +71,8 @@ darcy-coad-resumes/
 Same approach as [tim-daly-resumes](https://github.com/thedalycreative/tim-daly-resumes):
 
 1. **Content** comes from D'Arcy's own CV, reworked into standard Australian resume format.
-2. **Generate.** A script writes the HTML pages, with icons from [Bootstrap Icons](https://icons.getbootstrap.com/) inlined as SVG.
-3. **Print.** Headless Chrome (via [Playwright](https://playwright.dev/)) prints each page to an A4 PDF, so the PDFs match the web pages.
+2. **Generate.** A script writes the HTML, with icons from [Bootstrap Icons](https://icons.getbootstrap.com/) inlined as SVG.
+3. **Print.** Headless Chrome (via [Playwright](https://playwright.dev/)) prints the page to an A4 PDF, so the PDF matches the web page.
 4. **Deploy.** [GitHub Pages](https://pages.github.com/) serves the `main` branch.
 
 ### Run it locally
@@ -96,4 +91,4 @@ Or just double-click `index.html`.
 
 **D'Arcy Coad** · Perth, Western Australia
 
-📞 0411 017 875 · ✉️ [coad.darcy@gmail.com](mailto:coad.darcy@gmail.com) · 💼 [linkedin.com/in/d-arcycoad-36bc](https://www.linkedin.com/in/d-arcycoad-36bc/)
+📞 0411 017 875 · ✉️ [coad.darcy@gmail.com](mailto:coad.darcy@gmail.com) · 💼 [linkedin.com/in/d-arcycoad-36bc](https://www.linkedin.com/in/d-arcycoad-36bc/) · ✂️ [RE:FORM Alterations & Tailoring](https://reform-alterations.vercel.app/)

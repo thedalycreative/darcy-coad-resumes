@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="D'Arcy Coad — Retail Management · Fashion &amp; Textiles">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1630"/><stop offset="1" stop-color="#33224d"/></linearGradient>
+    <radialGradient id="glow1" cx="0.88" cy="0" r="0.55"><stop offset="0" stop-color="#ec4899" stop-opacity=".45"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="1.1" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#glow2)"/>
+  <path d="M60 205 q40 -14 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#f9a8d4" stroke-opacity=".35" stroke-width="2" stroke-dasharray="7 7"/>
+  <circle cx="140" cy="118" r="62" fill="url(#mg)"/>
+  <circle cx="140" cy="118" r="62" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4"/>
+  <text x="140" y="138" text-anchor="middle" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="54" font-weight="800" fill="#fff">DC</text>
+  <text x="240" y="118" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="64" font-weight="800" fill="#fff">D'Arcy Coad</text>
+  <text x="242" y="160" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="26" font-weight="600" fill="#f9a8d4">Retail Management · Fashion &amp; Textiles · Visual Merchandising</text>
+</svg>

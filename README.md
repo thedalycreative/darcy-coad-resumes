@@ -96,4 +96,4 @@ Or just double-click `index.html`.
 
 **D'Arcy Coad** · Perth, Western Australia
 
-📞 0411 017 875 · ✉️ [darcy.coad@outlook.com.au](mailto:darcy.coad@outlook.com.au) · 💼 [linkedin.com/in/d-arcycoad-36bc](https://www.linkedin.com/in/d-arcycoad-36bc/)
+📞 0411 017 875 · ✉️ [coad.darcy@gmail.com](mailto:coad.darcy@gmail.com) · 💼 [linkedin.com/in/d-arcycoad-36bc](https://www.linkedin.com/in/d-arcycoad-36bc/)

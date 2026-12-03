@@ -192,3 +192,31 @@ p{margin:0 0 6px}
 .edu ul{margin:2px 0 0;padding-left:15px;font-size:8.9pt}
 .edu ul li::marker{color:var(--accent)}
 @media (max-width:720px){.refs{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+
+/* logos and badges */
+.logo img{object-fit:contain}
+.logo.badge-icon{display:grid;place-items:center;background:#fce7f3;color:var(--accent-dark);box-shadow:none}
+.logo.badge-icon .icon{width:18px;height:18px}
+
+/* exhibitions and volunteer cards */
+.lead{font-size:9.2pt;color:var(--text);margin:0 0 7px}
+.shows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.shows.vols{grid-template-columns:repeat(3,1fr)}
+.show{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border-radius:12px;break-inside:avoid;
+  background:linear-gradient(135deg,#fdf2f8,#f5f3ff);border:1px solid #fbcfe8}
+.show-ic{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--accent),#8b5cf6);box-shadow:0 2px 6px rgba(157,23,77,.25)}
+.show-ic .icon{width:16px;height:16px}
+.show b{display:block;color:var(--ink);font-size:10pt;line-height:1.2}
+.show-where{display:block;font-size:8.7pt;color:var(--text);margin-top:1px}
+.show-when{display:inline-flex;align-items:center;gap:4px;margin-top:4px;font-size:7.8pt;font-weight:600;
+  color:var(--accent-dark);background:#fff;border:1px solid #fbcfe8;border-radius:999px;padding:1px 8px}
+.show-when .icon{width:10px;height:10px}
+@media (max-width:720px){.shows,.shows.vols{grid-template-columns:1fr}}
+.shows{grid-template-columns:repeat(3,1fr);gap:6px}
+.show{padding:7px 9px;gap:8px}
+.show-ic{width:28px;height:28px}
+.show-ic .icon{width:14px;height:14px}
+.show b{font-size:9.4pt}
+.show-where{font-size:8.4pt}
+section:has(.shows){break-inside:avoid}

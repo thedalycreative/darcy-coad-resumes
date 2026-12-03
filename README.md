@@ -26,7 +26,7 @@ The online home of D'Arcy Coad's fashion & textiles resume. D'Arcy is a First Cl
 
 | View online | Download |
 |---|---|
-| **[thedalycreative.github.io/darcy-coad-resumes](https://thedalycreative.github.io/darcy-coad-resumes/)** | [PDF · 2 pages](assets/pdf/Darcy-Coad-Resume-Fashion-Textiles.pdf) · [Word](assets/docx/Darcy-Coad-Resume-Fashion-Textiles.docx) |
+| **[thedalycreative.github.io/darcy-coad-resumes](https://thedalycreative.github.io/darcy-coad-resumes/)** | [PDF · 3 pages](assets/pdf/Darcy-Coad-Resume-Fashion-Textiles.pdf) · [Word](assets/docx/Darcy-Coad-Resume-Fashion-Textiles.docx) |
 
 ---
 

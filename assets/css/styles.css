@@ -244,3 +244,25 @@ section:has(.tl-wrap){break-inside:avoid}
 .job-link{display:inline-flex;align-items:center;gap:5px;margin-top:4px;font-size:8.2pt;font-weight:600;
   padding:2px 10px;border-radius:999px;background:#fce7f3;color:var(--accent-dark)}
 .job-link:hover{text-decoration:none;background:var(--accent-light)}
+
+/* ---------- v3: roomier layout, logo timelines ---------- */
+main{padding-top:20px}
+section{margin-top:17px}
+h2{margin-bottom:10px}
+.job{padding:9px 0;gap:12px}
+.job ul{margin-top:4px}
+.job li{margin:2px 0}
+.caps{gap:9px 16px}
+.lead{margin-bottom:10px}
+.tl-wrap{gap:0 22px}
+.tl li{grid-template-columns:38px 1fr;gap:11px;padding:0 0 14px}
+.tl li::before{left:18px;top:42px;bottom:4px}
+.tl .logo{position:relative;z-index:1}
+.tl-body b{display:block;color:var(--ink);font-size:10pt;line-height:1.25}
+.tl-when{display:inline-flex;align-items:center;gap:4px;margin-top:4px;font-size:7.8pt;font-weight:600;
+  color:var(--accent-dark);background:#fce7f3;border-radius:999px;padding:1px 8px}
+.tl-when .icon{width:10px;height:10px}
+.tl-wrap:has(> .tl:nth-child(3)){grid-template-columns:repeat(3,1fr)}
+.refs{gap:12px}
+.ref{padding:11px 13px}
+@media (max-width:720px){.tl-wrap:has(> .tl:nth-child(3)){grid-template-columns:1fr}}
